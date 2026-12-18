@@ -1,0 +1,26 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "seedance-prompt-writing",
+  "version": "1.0.0",
+  "description": "按火山引擎官方规范优化和改写 Doubao-Seedance-2.5 系列视频生成提示词",
+  "author": {
+    "name": "xiaowo"
+  },
+  "license": "MIT",
+  "keywords": ["seedance", "seedance-2.5", "video-generation", "prompt", "doubao", "提示词", "视频生成"],
+  "extensions": {
+    "ai.workbuddy": {
+      "schemaVersion": "1.0.0",
+      "display": {
+        "displayName": {
+          "zh": "Seedance 2.5 提示词优化",
+          "en": "Seedance 2.5 Prompt Writer"
+        },
+        "description": {
+          "zh": "按官方规范改写 Seedance 2.5 视频提示词：文生视频、首尾帧、多模态参考、视频编辑与延长",
+          "en": "Rewrite and optimize Doubao-Seedance-2.5 video prompts per the official guide: T2V, first/last frame, omni-reference, video edit and extend"
+        }
+      }
+    }
+  }
+}
